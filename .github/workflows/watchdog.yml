@@ -266,7 +266,9 @@ jobs:
                         --jq '.jobs[0] | [.id, ([.steps[] | select(.conclusion == "failure") | .name][0] // "")] | @tsv' 2>/dev/null || true)
             job=$(printf '%s' "$jobinfo" | cut -f1)
             step=$(printf '%s' "$jobinfo" | cut -f2)
-            log=$(gh api "repos/$repo/actions/jobs/$job/logs" 2> log-err.txt || true)
+            # Job logs carry ANSI colour codes, and gh refuses to print a
+            # response with escape sequences unless told to.
+            log=$(gh api --allow-escape-sequences "repos/$repo/actions/jobs/$job/logs" 2> log-err.txt || true)
             errors=$(printf '%s\n' "$log" | grep -F '##[error]' | sed -e 's/^.*##\[error\]//' -e "s/'[^']*'/…/g" || true)
             cause=$(printf '%s\n' "$errors" | grep -v '^Process completed with exit code' | head -n 1)
             [ -z "$cause" ] && cause=$(printf '%s\n' "$errors" | head -n 1)
