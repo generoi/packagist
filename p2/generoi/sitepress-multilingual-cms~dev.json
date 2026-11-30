@@ -23,7 +23,7 @@
                     "source": "https://github.com/generoi/sitepress-multilingual-cms/tree/4.6.4",
                     "issues": "https://github.com/generoi/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-11-30T13:34:17+00:00"
+                "published-time": "2026-11-30T13:37:32+00:00"
             },
             {
                 "name": "generoi/sitepress-multilingual-cms",
@@ -32,23 +32,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/sitepress-multilingual-cms.git",
-                    "reference": "d9716d236fc1d042068b98686011f84416c4129c"
+                    "reference": "c2d9a491f74ccb07ced5d6f0df634f8ab4bdf17f"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/sitepress-multilingual-cms/zipball/d9716d236fc1d042068b98686011f84416c4129c",
-                    "reference": "d9716d236fc1d042068b98686011f84416c4129c",
+                    "url": "https://api.github.com/repos/generoi/sitepress-multilingual-cms/zipball/c2d9a491f74ccb07ced5d6f0df634f8ab4bdf17f",
+                    "reference": "c2d9a491f74ccb07ced5d6f0df634f8ab4bdf17f",
                     "shasum": ""
                 },
-                "time": "2026-10-22T04:22:46+00:00",
+                "time": "2026-11-30T13:34:47+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "https://wpml.org/",
                 "support": {
-                    "source": "https://github.com/generoi/sitepress-multilingual-cms/tree/5.2.0",
+                    "source": "https://github.com/generoi/sitepress-multilingual-cms/tree/5.4.1",
                     "issues": "https://github.com/generoi/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-11-30T13:34:17+00:00"
+                "published-time": "2026-11-30T13:37:32+00:00"
             }
         ]
     }
