@@ -67,7 +67,7 @@
                     "issues": "https://github.com/generoi/gravityforms-elisadesk/issues",
                     "source": "https://github.com/generoi/gravityforms-elisadesk/tree/ci/satis-rebuild-hook"
                 },
-                "published-time": "2026-11-30T04:38:49+00:00"
+                "published-time": "2026-11-30T12:43:47+00:00"
             },
             {
                 "name": "generoi/gravityforms-elisadesk",
@@ -76,12 +76,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/generoi/gravityforms-elisadesk.git",
-                    "reference": "3792eaf5f7d052c6cead396787dbef6b2976191e"
+                    "reference": "07859f21fde967859c1d605d650076a3bb0ec106"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/gravityforms-elisadesk/zipball/3792eaf5f7d052c6cead396787dbef6b2976191e",
-                    "reference": "3792eaf5f7d052c6cead396787dbef6b2976191e",
+                    "url": "https://api.github.com/repos/generoi/gravityforms-elisadesk/zipball/07859f21fde967859c1d605d650076a3bb0ec106",
+                    "reference": "07859f21fde967859c1d605d650076a3bb0ec106",
                     "shasum": ""
                 },
                 "require": {
@@ -91,7 +91,7 @@
                     "laravel/pint": "^1.17",
                     "phpunit/phpunit": "^9.6 || ^10.0"
                 },
-                "time": "2026-07-31T15:59:40+00:00",
+                "time": "2026-11-30T12:40:29+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "autoload": {
@@ -134,9 +134,9 @@
                 ],
                 "support": {
                     "issues": "https://github.com/generoi/gravityforms-elisadesk/issues",
-                    "source": "https://github.com/generoi/gravityforms-elisadesk/tree/main"
+                    "source": "https://github.com/generoi/gravityforms-elisadesk/tree/v1.0.2"
                 },
-                "published-time": "2026-11-30T04:38:49+00:00"
+                "published-time": "2026-11-30T12:43:47+00:00"
             }
         ]
     }
