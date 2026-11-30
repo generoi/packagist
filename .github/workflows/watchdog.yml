@@ -24,6 +24,12 @@
 #      only picked up by the scheduled rebuild. Composer reports "Nothing to
 #      modify in lock file" and exits 0 against a stale index, so this reads
 #      downstream as "already up to date" rather than as a failure.
+#   7. Build workflows that run every night and fail. Check 3 only asks when
+#      the last run was, so these looked healthy: wb-paytrail-maksutavat failed
+#      for 18 days from 2026-11-12 and missed a release with seven security
+#      fixes. Covers every mirror, not just satis.json: any non-archived repo
+#      whose build.yml uses github-action-update-plugins, so mirrors served
+#      elsewhere are watched too.
 #
 # AUTH — every check here is cross-repo, so GITHUB_TOKEN is no use: it is scoped
 # to this repo alone. Authenticates as the `genero-watchdog-bot` GitHub App,
@@ -48,9 +54,11 @@ name: Watchdog
 
 on:
   schedule:
-    # Mondays 06:00 UTC. Clear of the 04:05 mirror crons and the 04:30 rebuild,
-    # so the states we read have settled.
-    - cron: '0 6 * * 1'
+    # Daily 06:00 UTC. Clear of the 04:05 mirror crons and the 04:30 rebuild,
+    # so the states we read have settled. Daily rather than weekly because of
+    # check 7: a mirror failing every night is a release we are not shipping.
+    # This is a public repo, so the minutes are free.
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 env:
@@ -81,6 +89,9 @@ env:
   # ignore list is how woocommerce-gateway-verifone went unnoticed for 15 months.
   IGNORED: ''
   STALE_RUN_DAYS: '7'
+  # Check 7. Above one night so a vendor endpoint that fails now and then
+  # (best-woocommerce-feed-pro answers HTML some nights) does not alert.
+  FAILING_DAYS: '3'
 
 jobs:
   audit:
@@ -130,6 +141,7 @@ jobs:
 
           : > findings.txt
           : > active.txt
+          : > builds.txt
           manual_count=0
 
           note() { printf '%s\n' "$1" >> findings.txt; }
@@ -174,6 +186,9 @@ jobs:
               continue
             fi
 
+            # Check 7 reads this list rather than asking every repo again.
+            printf '%s\t%s\n' "$repo" "$id" >> builds.txt
+
             last=$(gh api "repos/$repo/actions/workflows/$id/runs?per_page=1" \
                      --jq '.workflow_runs[0].created_at // empty' 2>/dev/null || true)
             if [ -z "$last" ]; then
@@ -191,6 +206,62 @@ jobs:
           if [ "$sstate" != "active" ]; then
             note "INDEX_STALE|$GITHUB_REPOSITORY|Satis Build is '$sstate' — the scheduled rebuild safety net is gone; the keepalive in satis.yml has failed"
           fi
+
+          # ---- 7: Build runs, but fails every night ------------------------
+          # Add the mirrors satis.json does not list: every non-archived repo
+          # whose build.yml uses github-action-update-plugins. A 404 just means
+          # the repo has no build.yml.
+          gh api --paginate "orgs/$GITHUB_REPOSITORY_OWNER/repos?per_page=100&type=all" \
+            --jq '.[] | select(.archived | not) | .full_name' 2>/dev/null | sort > org-repos.txt
+          while read -r repo; do
+            [ -z "$repo" ] && continue
+            cut -f1 builds.txt | grep -qxF "$repo" && continue
+            body=$(gh api "repos/$repo/contents/.github/workflows/build.yml" --jq '.content' 2>/dev/null | base64 -d 2>/dev/null || true)
+            printf '%s' "$body" | grep -q 'github-action-update-plugins' || continue
+            id=$(gh api "repos/$repo/actions/workflows" \
+                   --jq '.workflows[] | select(.path==".github/workflows/build.yml" and .state=="active") | .id' 2>/dev/null || true)
+            # A disabled one is check 1's job for satis mirrors; for the others
+            # report it here, or it is the same silent failure.
+            if [ -z "$id" ]; then
+              note "DISABLED|$repo|Build is not active (not in satis.json)"
+              continue
+            fi
+            printf '%s\t%s\n' "$repo" "$id" >> builds.txt
+          done < org-repos.txt
+
+          while IFS=$'\t' read -r repo id; do
+            [ -z "$repo" ] && continue
+
+            # Only mirrors that are still running and whose latest run failed.
+            # One that stopped running is check 3's; one made manual-only on
+            # purpose (gf-pipedrive-crm-perks-pro) would otherwise alert forever.
+            latest=$(gh api "repos/$repo/actions/workflows/$id/runs?per_page=1" \
+                       --jq '.workflow_runs[0] | [.id, .conclusion, .created_at] | @tsv' 2>/dev/null || true)
+            [ -z "$latest" ] && continue
+            run=$(printf '%s' "$latest" | cut -f1)
+            [ "$(printf '%s' "$latest" | cut -f2)" != "failure" ] && continue
+            ran=$(printf '%s' "$latest" | cut -f3)
+            [ $(( ( $(date +%s) - $(date -d "$ran" +%s) ) / 86400 )) -gt "$STALE_RUN_DAYS" ] && continue
+
+            ok=$(gh api "repos/$repo/actions/workflows/$id/runs?status=success&per_page=1" \
+                   --jq '.workflow_runs[0].created_at // "never"' 2>/dev/null || true)
+            [ -z "$ok" ] && continue
+            if [ "$ok" != "never" ]; then
+              age=$(( ( $(date +%s) - $(date -d "$ok" +%s) ) / 86400 ))
+              [ "$age" -le "$FAILING_DAYS" ] && continue
+              since="last succeeded ${age}d ago"
+            else
+              since="has never succeeded"
+            fi
+
+            # Quote the failing run's own error, skipping the generic
+            # "Process completed with exit code 1" when there is a better one.
+            job=$(gh api "repos/$repo/actions/runs/$run/jobs" --jq '.jobs[0].id' 2>/dev/null || true)
+            cause=$(gh api "repos/$repo/check-runs/$job/annotations" \
+                      --jq '[.[] | select(.annotation_level == "failure") | .message | split("\n")[0] | gsub("'"'"'[^'"'"']*'"'"'"; "…")]
+                            | (map(select(test("^Process completed with exit code") | not)) + .)[0] // ""' 2>/dev/null || true)
+            note "FAILING|$repo|Build $since: ${cause:0:160} — https://github.com/$repo/actions/runs/$run"
+          done < builds.txt
 
           # ---- 5..6: rebuild wiring, then PAT grants -------------------------
           # Which workflow in $1 calls update.yml? Echoes its filename, or nothing.
@@ -256,12 +327,13 @@ jobs:
 
           urgent=0
           : > alert.txt
-          for kind in INDEX_STALE DISABLED NO_BUILD_WF NEVER_RAN STALE_RUN NO_REBUILD_HOOK NO_PAT_GRANT; do
+          for kind in INDEX_STALE DISABLED FAILING NO_BUILD_WF NEVER_RAN STALE_RUN NO_REBUILD_HOOK NO_PAT_GRANT; do
             rows=$(grep "^$kind|" findings.txt 2>/dev/null || true)
             [ -z "$rows" ] && continue
             case "$kind" in
               INDEX_STALE)  title="Rebuild safety net gone"; sev=urgent ;;
               DISABLED)     title="Workflow disabled"; sev=urgent ;;
+              FAILING)      title="Failing every run"; sev=urgent ;;
               NO_BUILD_WF)  title="No updater"; sev=info ;;
               NEVER_RAN)    title="Never ran"; sev=urgent ;;
               STALE_RUN)    title="Not running"; sev=urgent ;;
