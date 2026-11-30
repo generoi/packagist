@@ -256,10 +256,16 @@ jobs:
 
             # Quote the failing run's own error, skipping the generic
             # "Process completed with exit code 1" when there is a better one.
+            # Read from the job log, not the check-run annotations: the
+            # watchdog app has Actions read but no Checks permission, and the
+            # annotations call answers 403 (gh then prints that JSON body on
+            # stdout). A log it cannot read has no ##[error] line, so the
+            # cause is just left empty.
             job=$(gh api "repos/$repo/actions/runs/$run/jobs" --jq '.jobs[0].id' 2>/dev/null || true)
-            cause=$(gh api "repos/$repo/check-runs/$job/annotations" \
-                      --jq '[.[] | select(.annotation_level == "failure") | .message | split("\n")[0] | gsub("'"'"'[^'"'"']*'"'"'"; "…")]
-                            | (map(select(test("^Process completed with exit code") | not)) + .)[0] // ""' 2>/dev/null || true)
+            errors=$(gh api "repos/$repo/actions/jobs/$job/logs" 2>/dev/null \
+                       | grep -F '##[error]' | sed -e 's/^.*##\[error\]//' -e "s/'[^']*'/…/g" || true)
+            cause=$(printf '%s\n' "$errors" | grep -v '^Process completed with exit code' | head -n 1)
+            [ -z "$cause" ] && cause=$(printf '%s\n' "$errors" | head -n 1)
             note "FAILING|$repo|Build $since: ${cause:0:160} — https://github.com/$repo/actions/runs/$run"
           done < builds.txt
 
