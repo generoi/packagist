@@ -23,7 +23,7 @@
                     "source": "https://github.com/generoi/polylang-wc/tree/v1.7.0",
                     "issues": "https://github.com/generoi/polylang-wc/issues"
                 },
-                "published-time": "2026-12-01T16:40:57+00:00"
+                "published-time": "2026-12-02T04:24:59+00:00"
             },
             {
                 "name": "generoi/polylang-wc",
@@ -32,23 +32,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/polylang-wc.git",
-                    "reference": "8fa919b079878c2e1234f33b12a33f95c58c8298"
+                    "reference": "e059301f7c97e73d9eecf61d861362aad86caa68"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/polylang-wc/zipball/8fa919b079878c2e1234f33b12a33f95c58c8298",
-                    "reference": "8fa919b079878c2e1234f33b12a33f95c58c8298",
+                    "url": "https://api.github.com/repos/generoi/polylang-wc/zipball/e059301f7c97e73d9eecf61d861362aad86caa68",
+                    "reference": "e059301f7c97e73d9eecf61d861362aad86caa68",
                     "shasum": ""
                 },
-                "time": "2026-10-13T04:32:04+00:00",
+                "time": "2026-12-02T04:22:13+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "https://polylang.pro/downloads/polylang-for-woocommerce/",
                 "support": {
-                    "source": "https://github.com/generoi/polylang-wc/tree/2.2.7",
+                    "source": "https://github.com/generoi/polylang-wc/tree/2.3",
                     "issues": "https://github.com/generoi/polylang-wc/issues"
                 },
-                "published-time": "2026-12-01T16:40:57+00:00"
+                "published-time": "2026-12-02T04:24:59+00:00"
             }
         ]
     }
