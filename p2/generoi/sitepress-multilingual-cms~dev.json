@@ -23,7 +23,7 @@
                     "source": "https://github.com/generoi/sitepress-multilingual-cms/tree/4.6.4",
                     "issues": "https://github.com/generoi/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-02T16:42:29+00:00"
+                "published-time": "2026-12-03T04:22:49+00:00"
             },
             {
                 "name": "generoi/sitepress-multilingual-cms",
@@ -32,23 +32,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/sitepress-multilingual-cms.git",
-                    "reference": "c2d9a491f74ccb07ced5d6f0df634f8ab4bdf17f"
+                    "reference": "85aadaa82eb908c462ea5a09ce0966046667d1da"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/sitepress-multilingual-cms/zipball/c2d9a491f74ccb07ced5d6f0df634f8ab4bdf17f",
-                    "reference": "c2d9a491f74ccb07ced5d6f0df634f8ab4bdf17f",
+                    "url": "https://api.github.com/repos/generoi/sitepress-multilingual-cms/zipball/85aadaa82eb908c462ea5a09ce0966046667d1da",
+                    "reference": "85aadaa82eb908c462ea5a09ce0966046667d1da",
                     "shasum": ""
                 },
-                "time": "2026-11-30T13:34:47+00:00",
+                "time": "2026-12-03T04:20:15+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "https://wpml.org/",
                 "support": {
-                    "source": "https://github.com/generoi/sitepress-multilingual-cms/tree/5.4.1",
+                    "source": "https://github.com/generoi/sitepress-multilingual-cms/tree/5.4.2",
                     "issues": "https://github.com/generoi/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-02T16:42:29+00:00"
+                "published-time": "2026-12-03T04:22:49+00:00"
             }
         ]
     }

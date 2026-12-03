@@ -8,23 +8,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/wp-all-export-pro.git",
-                    "reference": "b5b90d9f5c86a022297d55d5d8ad4100c67b0803"
+                    "reference": "7878920fbee2d0d4a21d5a24d07541d49282ad0a"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/wp-all-export-pro/zipball/b5b90d9f5c86a022297d55d5d8ad4100c67b0803",
-                    "reference": "b5b90d9f5c86a022297d55d5d8ad4100c67b0803",
+                    "url": "https://api.github.com/repos/generoi/wp-all-export-pro/zipball/7878920fbee2d0d4a21d5a24d07541d49282ad0a",
+                    "reference": "7878920fbee2d0d4a21d5a24d07541d49282ad0a",
                     "shasum": ""
                 },
-                "time": "2026-11-30T04:17:32+00:00",
+                "time": "2026-12-03T04:19:37+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "http://www.wpallimport.com",
                 "support": {
-                    "source": "https://github.com/generoi/wp-all-export-pro/tree/2.1.0",
+                    "source": "https://github.com/generoi/wp-all-export-pro/tree/2.1.1",
                     "issues": "https://github.com/generoi/wp-all-export-pro/issues"
                 },
-                "published-time": "2026-12-02T16:42:29+00:00"
+                "published-time": "2026-12-03T04:22:49+00:00"
             }
         ]
     }
