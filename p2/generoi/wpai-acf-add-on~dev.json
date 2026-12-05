@@ -8,23 +8,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/wpai-acf-add-on.git",
-                    "reference": "c22c6a204d8a0792d78857f20d3f0778e707806f"
+                    "reference": "9e5a8da25ff40d9ff8a1f049fd5ef145e53802b4"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/wpai-acf-add-on/zipball/c22c6a204d8a0792d78857f20d3f0778e707806f",
-                    "reference": "c22c6a204d8a0792d78857f20d3f0778e707806f",
+                    "url": "https://api.github.com/repos/generoi/wpai-acf-add-on/zipball/9e5a8da25ff40d9ff8a1f049fd5ef145e53802b4",
+                    "reference": "9e5a8da25ff40d9ff8a1f049fd5ef145e53802b4",
                     "shasum": ""
                 },
-                "time": "2026-08-04T05:10:07+00:00",
+                "time": "2026-12-05T04:14:26+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "http://www.wpallimport.com",
                 "support": {
-                    "source": "https://github.com/generoi/wpai-acf-add-on/tree/4.0.2",
+                    "source": "https://github.com/generoi/wpai-acf-add-on/tree/4.0.3",
                     "issues": "https://github.com/generoi/wpai-acf-add-on/issues"
                 },
-                "published-time": "2026-12-04T16:35:40+00:00"
+                "published-time": "2026-12-05T04:17:42+00:00"
             }
         ]
     }
