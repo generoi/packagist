@@ -1,8 +1,8 @@
 {
     "packages": [],
     "includes": {
-        "include/all$1607b7dc0226b7e0498e664dd062d2bcbf17b0f3.json": {
-            "sha1": "1607b7dc0226b7e0498e664dd062d2bcbf17b0f3"
+        "include/all$b52c127c4b670834ebd2443eda3cec2a5c2eb460.json": {
+            "sha1": "b52c127c4b670834ebd2443eda3cec2a5c2eb460"
         }
     },
     "metadata-url": "/packagist/p2/%package%.json",
