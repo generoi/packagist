@@ -8,23 +8,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/wpae-woocommerce-add-on.git",
-                    "reference": "0cab3eb177ca3acecab4d73d0a023b81c041b0d8"
+                    "reference": "e884edb2a3f00745110a0aba0decf2649bce03ad"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/wpae-woocommerce-add-on/zipball/0cab3eb177ca3acecab4d73d0a023b81c041b0d8",
-                    "reference": "0cab3eb177ca3acecab4d73d0a023b81c041b0d8",
+                    "url": "https://api.github.com/repos/generoi/wpae-woocommerce-add-on/zipball/e884edb2a3f00745110a0aba0decf2649bce03ad",
+                    "reference": "e884edb2a3f00745110a0aba0decf2649bce03ad",
                     "shasum": ""
                 },
-                "time": "2026-10-21T04:23:35+00:00",
+                "time": "2026-12-06T04:14:14+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "http://www.wpallimport.com",
                 "support": {
-                    "source": "https://github.com/generoi/wpae-woocommerce-add-on/tree/1.0.12",
+                    "source": "https://github.com/generoi/wpae-woocommerce-add-on/tree/2.0.0",
                     "issues": "https://github.com/generoi/wpae-woocommerce-add-on/issues"
                 },
-                "published-time": "2026-12-05T16:35:37+00:00"
+                "published-time": "2026-12-06T04:16:30+00:00"
             }
         ]
     }
