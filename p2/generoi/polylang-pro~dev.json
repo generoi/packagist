@@ -8,23 +8,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/polylang-pro.git",
-                    "reference": "9391e7c5d5c1cce071c78619501c5631c2a85c53"
+                    "reference": "f9ed26f01a9317f6953933229413de04ec3318c8"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/polylang-pro/zipball/9391e7c5d5c1cce071c78619501c5631c2a85c53",
-                    "reference": "9391e7c5d5c1cce071c78619501c5631c2a85c53",
+                    "url": "https://api.github.com/repos/generoi/polylang-pro/zipball/f9ed26f01a9317f6953933229413de04ec3318c8",
+                    "reference": "f9ed26f01a9317f6953933229413de04ec3318c8",
                     "shasum": ""
                 },
-                "time": "2026-11-10T04:15:13+00:00",
+                "time": "2026-12-09T04:18:25+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "https://polylang.pro",
                 "support": {
-                    "source": "https://github.com/generoi/polylang-pro/tree/3.9.2",
+                    "source": "https://github.com/generoi/polylang-pro/tree/3.9.3",
                     "issues": "https://github.com/generoi/polylang-pro/issues"
                 },
-                "published-time": "2026-12-08T16:35:40+00:00"
+                "published-time": "2026-12-09T04:22:16+00:00"
             },
             {
                 "name": "generoi/polylang-pro",
@@ -48,7 +48,7 @@
                     "source": "https://github.com/generoi/polylang-pro/tree/v3.3.1",
                     "issues": "https://github.com/generoi/polylang-pro/issues"
                 },
-                "published-time": "2026-12-08T16:35:40+00:00"
+                "published-time": "2026-12-09T04:22:16+00:00"
             }
         ]
     }
