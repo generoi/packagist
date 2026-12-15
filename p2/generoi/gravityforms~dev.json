@@ -23,7 +23,7 @@
                     "source": "https://github.com/generoi/gravityforms/tree/fix/wp-cli-cron-exit",
                     "issues": "https://github.com/generoi/gravityforms/issues"
                 },
-                "published-time": "2026-12-15T16:41:31+00:00"
+                "published-time": "2026-12-15T18:09:34+00:00"
             },
             {
                 "name": "generoi/gravityforms",
@@ -32,23 +32,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/gravityforms.git",
-                    "reference": "4eda7c6abfded4af6732491a49aaa5b1da921717"
+                    "reference": "8ecbc59aef36c828580194c8b0479745d676a5e3"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/gravityforms/zipball/4eda7c6abfded4af6732491a49aaa5b1da921717",
-                    "reference": "4eda7c6abfded4af6732491a49aaa5b1da921717",
+                    "url": "https://api.github.com/repos/generoi/gravityforms/zipball/8ecbc59aef36c828580194c8b0479745d676a5e3",
+                    "reference": "8ecbc59aef36c828580194c8b0479745d676a5e3",
                     "shasum": ""
                 },
-                "time": "2026-11-18T04:15:15+00:00",
+                "time": "2026-12-15T18:07:04+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "https://www.gravityforms.com/",
                 "support": {
-                    "source": "https://github.com/generoi/gravityforms/tree/3.2.3.1",
+                    "source": "https://github.com/generoi/gravityforms/tree/3.3.0",
                     "issues": "https://github.com/generoi/gravityforms/issues"
                 },
-                "published-time": "2026-12-15T16:41:31+00:00"
+                "published-time": "2026-12-15T18:09:34+00:00"
             },
             {
                 "name": "generoi/gravityforms",
@@ -72,7 +72,7 @@
                     "source": "https://github.com/generoi/gravityforms/tree/v2.7.11",
                     "issues": "https://github.com/generoi/gravityforms/issues"
                 },
-                "published-time": "2026-12-15T16:41:31+00:00"
+                "published-time": "2026-12-15T18:09:34+00:00"
             }
         ]
     }
