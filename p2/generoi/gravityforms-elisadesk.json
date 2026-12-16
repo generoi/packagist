@@ -67,7 +67,7 @@
                     "issues": "https://github.com/generoi/gravityforms-elisadesk/issues",
                     "source": "https://github.com/generoi/gravityforms-elisadesk/tree/v1.0.0"
                 },
-                "published-time": "2026-12-16T04:35:10+00:00"
+                "published-time": "2026-12-16T11:16:32+00:00"
             },
             {
                 "name": "generoi/gravityforms-elisadesk",
@@ -135,7 +135,7 @@
                     "issues": "https://github.com/generoi/gravityforms-elisadesk/issues",
                     "source": "https://github.com/generoi/gravityforms-elisadesk/tree/v1.0.1"
                 },
-                "published-time": "2026-12-16T04:35:10+00:00"
+                "published-time": "2026-12-16T11:16:32+00:00"
             },
             {
                 "name": "generoi/gravityforms-elisadesk",
@@ -203,7 +203,75 @@
                     "issues": "https://github.com/generoi/gravityforms-elisadesk/issues",
                     "source": "https://github.com/generoi/gravityforms-elisadesk/tree/v1.0.2"
                 },
-                "published-time": "2026-12-16T04:35:10+00:00"
+                "published-time": "2026-12-16T11:16:32+00:00"
+            },
+            {
+                "name": "generoi/gravityforms-elisadesk",
+                "version": "v1.0.3",
+                "version_normalized": "1.0.3.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/generoi/gravityforms-elisadesk.git",
+                    "reference": "ebb29dea91e7b3b0f5fbbdab18275097eb365f8b"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/generoi/gravityforms-elisadesk/zipball/ebb29dea91e7b3b0f5fbbdab18275097eb365f8b",
+                    "reference": "ebb29dea91e7b3b0f5fbbdab18275097eb365f8b",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0"
+                },
+                "require-dev": {
+                    "laravel/pint": "^1.17",
+                    "phpunit/phpunit": "^9.6 || ^10.0"
+                },
+                "time": "2026-12-16T11:02:10+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "Genero\\ElisaDesk\\": "src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Genero\\ElisaDesk\\Tests\\": "test/unit/"
+                    }
+                },
+                "scripts": {
+                    "lint": [
+                        "pint --test"
+                    ],
+                    "lint:fix": [
+                        "pint"
+                    ],
+                    "test": [
+                        "phpunit"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Genero",
+                        "email": "developers@genero.fi",
+                        "homepage": "https://genero.fi"
+                    }
+                ],
+                "description": "Gravity Forms feed addon that posts entries to Elisa Desk's generic form API.",
+                "homepage": "https://github.com/generoi/gravityforms-elisadesk",
+                "keywords": [
+                    "elisa-desk",
+                    "gravityforms",
+                    "wordpress"
+                ],
+                "support": {
+                    "issues": "https://github.com/generoi/gravityforms-elisadesk/issues",
+                    "source": "https://github.com/generoi/gravityforms-elisadesk/tree/v1.0.3"
+                },
+                "published-time": "2026-12-16T11:16:32+00:00"
             }
         ]
     }
