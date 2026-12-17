@@ -23,7 +23,7 @@
                     "source": "https://github.com/generoi/complianz-gdpr-premium/tree/feature/csp",
                     "issues": "https://github.com/generoi/complianz-gdpr-premium/issues"
                 },
-                "published-time": "2026-12-16T16:36:00+00:00"
+                "published-time": "2026-12-17T04:17:39+00:00"
             },
             {
                 "name": "generoi/complianz-gdpr-premium",
@@ -32,23 +32,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/complianz-gdpr-premium.git",
-                    "reference": "b9d1c560ccecdd52284a6445c8843a37d24738d8"
+                    "reference": "f9d9905e04e297a7e6bdc76713a00451709483de"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/complianz-gdpr-premium/zipball/b9d1c560ccecdd52284a6445c8843a37d24738d8",
-                    "reference": "b9d1c560ccecdd52284a6445c8843a37d24738d8",
+                    "url": "https://api.github.com/repos/generoi/complianz-gdpr-premium/zipball/f9d9905e04e297a7e6bdc76713a00451709483de",
+                    "reference": "f9d9905e04e297a7e6bdc76713a00451709483de",
                     "shasum": ""
                 },
-                "time": "2026-11-27T04:16:53+00:00",
+                "time": "2026-12-17T04:15:24+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "https://complianz.io/",
                 "support": {
-                    "source": "https://github.com/generoi/complianz-gdpr-premium/tree/7.6.9",
+                    "source": "https://github.com/generoi/complianz-gdpr-premium/tree/7.6.10",
                     "issues": "https://github.com/generoi/complianz-gdpr-premium/issues"
                 },
-                "published-time": "2026-12-16T16:36:00+00:00"
+                "published-time": "2026-12-17T04:17:39+00:00"
             }
         ]
     }
