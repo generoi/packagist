@@ -23,7 +23,8 @@
                     "source": "https://github.com/generoi/social-wall/tree/2.2.2",
                     "issues": "https://github.com/generoi/social-wall/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             },
             {
                 "name": "generoi/social-wall",
@@ -47,7 +48,8 @@
                     "source": "https://github.com/generoi/social-wall/tree/2.3",
                     "issues": "https://github.com/generoi/social-wall/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             },
             {
                 "name": "generoi/social-wall",
@@ -71,7 +73,8 @@
                     "source": "https://github.com/generoi/social-wall/tree/2.4.1",
                     "issues": "https://github.com/generoi/social-wall/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             },
             {
                 "name": "generoi/social-wall",
@@ -95,7 +98,8 @@
                     "source": "https://github.com/generoi/social-wall/tree/2.4.2",
                     "issues": "https://github.com/generoi/social-wall/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             },
             {
                 "name": "generoi/social-wall",
@@ -119,7 +123,8 @@
                     "source": "https://github.com/generoi/social-wall/tree/2.4.3",
                     "issues": "https://github.com/generoi/social-wall/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             },
             {
                 "name": "generoi/social-wall",
@@ -143,7 +148,8 @@
                     "source": "https://github.com/generoi/social-wall/tree/2.4.4",
                     "issues": "https://github.com/generoi/social-wall/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             },
             {
                 "name": "generoi/social-wall",
@@ -167,7 +173,8 @@
                     "source": "https://github.com/generoi/social-wall/tree/2.4.5",
                     "issues": "https://github.com/generoi/social-wall/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             }
         ]
     }

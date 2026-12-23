@@ -23,7 +23,8 @@
                     "source": "https://github.com/generoi/cff-extensions/tree/1.7.3",
                     "issues": "https://github.com/generoi/cff-extensions/issues"
                 },
-                "published-time": "2026-12-23T04:35:49+00:00"
+                "abandoned": true,
+                "published-time": "2026-12-23T16:35:46+00:00"
             }
         ]
     }
