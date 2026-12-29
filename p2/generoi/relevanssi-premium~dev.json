@@ -23,7 +23,7 @@
                     "source": "https://github.com/generoi/relevanssi-premium/tree/fix/changelog-redirect",
                     "issues": "https://github.com/generoi/relevanssi-premium/issues"
                 },
-                "published-time": "2026-12-28T16:35:44+00:00"
+                "published-time": "2026-12-29T04:26:28+00:00"
             },
             {
                 "name": "generoi/relevanssi-premium",
@@ -32,23 +32,23 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:generoi/relevanssi-premium.git",
-                    "reference": "8745cdfed715a55bae10c46b0a522f6afa04b2ba"
+                    "reference": "6d40840aaa7a4289a1e965b3cb987852f487a126"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/relevanssi-premium/zipball/8745cdfed715a55bae10c46b0a522f6afa04b2ba",
-                    "reference": "8745cdfed715a55bae10c46b0a522f6afa04b2ba",
+                    "url": "https://api.github.com/repos/generoi/relevanssi-premium/zipball/6d40840aaa7a4289a1e965b3cb987852f487a126",
+                    "reference": "6d40840aaa7a4289a1e965b3cb987852f487a126",
                     "shasum": ""
                 },
-                "time": "2026-12-22T04:14:26+00:00",
+                "time": "2026-12-29T04:23:26+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "homepage": "https://www.relevanssi.com/buy-premium/",
                 "support": {
-                    "source": "https://github.com/generoi/relevanssi-premium/tree/2.31.14",
+                    "source": "https://github.com/generoi/relevanssi-premium/tree/2.31.15",
                     "issues": "https://github.com/generoi/relevanssi-premium/issues"
                 },
-                "published-time": "2026-12-28T16:35:44+00:00"
+                "published-time": "2026-12-29T04:26:28+00:00"
             }
         ]
     }
