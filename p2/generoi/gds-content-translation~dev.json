@@ -69,7 +69,78 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/chore/generic-examples",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
+            },
+            {
+                "name": "generoi/gds-content-translation",
+                "version": "dev-chore/release-bump",
+                "version_normalized": "dev-chore/release-bump",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/generoi/gds-content-translation.git",
+                    "reference": "1936746dd20a3ed2281912c9acbf7faed7ba9c26"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/generoi/gds-content-translation/zipball/1936746dd20a3ed2281912c9acbf7faed7ba9c26",
+                    "reference": "1936746dd20a3ed2281912c9acbf7faed7ba9c26",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0.0",
+                    "vanderlee/syllable": "^1.9"
+                },
+                "require-dev": {
+                    "laravel/pint": "^1.17",
+                    "phpunit/phpunit": "^9.0",
+                    "wp-phpunit/wp-phpunit": "^7.0",
+                    "yoast/phpunit-polyfills": "^2.0"
+                },
+                "time": "2026-12-30T14:35:49+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "GeneroWP\\ContentTranslation\\": "src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "GeneroWP\\ContentTranslation\\Tests\\": "tests/"
+                    }
+                },
+                "scripts": {
+                    "lint": [
+                        "pint --test"
+                    ],
+                    "lint:fix": [
+                        "pint"
+                    ],
+                    "test": [
+                        "phpunit"
+                    ],
+                    "test:wp-env": [
+                        "wp-env run tests-cli --env-cwd=wp-content/plugins/gds-content-translation vendor/bin/phpunit"
+                    ],
+                    "build:production": [
+                        "@composer install --optimize-autoloader --no-dev"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Genero",
+                        "email": "info@genero.fi"
+                    }
+                ],
+                "description": "Polylang Pro helpers for block translation rules, link remapping, and editorial translation status",
+                "homepage": "https://github.com/generoi/gds-content-translation",
+                "support": {
+                    "source": "https://github.com/generoi/gds-content-translation/tree/chore/release-bump",
+                    "issues": "https://github.com/generoi/gds-content-translation/issues"
+                },
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -125,7 +196,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/ci/satis-rebuild-hook",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -195,7 +266,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/ai-review-followup",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -265,7 +336,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/ai-translation-audit",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -336,7 +407,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/claude-engine",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -406,7 +477,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/gap-checks",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -476,7 +547,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/glossary",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -546,7 +617,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/page-scan",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -616,7 +687,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/phpunit-tests",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -687,7 +758,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/review-external-machine-translations",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -757,7 +828,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/review-robustness",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -828,7 +899,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/soft-hyphens",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -898,7 +969,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/strings-alts-screens",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -968,7 +1039,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/feat/untranslated-assets",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1038,7 +1109,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/audit-and-review",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1108,7 +1179,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/media-forms-robustness",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1178,7 +1249,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/media-in-patterns",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1248,7 +1319,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/preserve-query-string-on-translated-links",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1319,7 +1390,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/relink-lost-ids",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1390,7 +1461,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/review-inactive-languages",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1460,7 +1531,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/review-remarks-one-click",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1531,7 +1602,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/fix/translation-review-and-deepl-code",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1540,12 +1611,12 @@
                 "source": {
                     "type": "git",
                     "url": "https://github.com/generoi/gds-content-translation.git",
-                    "reference": "cd821c4921bcfac41aac6b28b580161b43f8f635"
+                    "reference": "b0dc946275db632029f8bc060db510914911189d"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/generoi/gds-content-translation/zipball/cd821c4921bcfac41aac6b28b580161b43f8f635",
-                    "reference": "cd821c4921bcfac41aac6b28b580161b43f8f635",
+                    "url": "https://api.github.com/repos/generoi/gds-content-translation/zipball/b0dc946275db632029f8bc060db510914911189d",
+                    "reference": "b0dc946275db632029f8bc060db510914911189d",
                     "shasum": ""
                 },
                 "require": {
@@ -1558,7 +1629,7 @@
                     "wp-phpunit/wp-phpunit": "^7.0",
                     "yoast/phpunit-polyfills": "^2.0"
                 },
-                "time": "2026-12-01T22:35:48+00:00",
+                "time": "2026-12-30T13:57:39+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "autoload": {
@@ -1603,7 +1674,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/master",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1673,7 +1744,7 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/memoize-block-link-translation",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
             },
             {
                 "name": "generoi/gds-content-translation",
@@ -1743,7 +1814,78 @@
                     "source": "https://github.com/generoi/gds-content-translation/tree/release/1.6.0",
                     "issues": "https://github.com/generoi/gds-content-translation/issues"
                 },
-                "published-time": "2026-12-30T04:35:27+00:00"
+                "published-time": "2026-12-30T14:39:53+00:00"
+            },
+            {
+                "name": "generoi/gds-content-translation",
+                "version": "dev-test/site-tests",
+                "version_normalized": "dev-test/site-tests",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/generoi/gds-content-translation.git",
+                    "reference": "a17b609e54acf6edf911f216dfa617ff00159ccc"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/generoi/gds-content-translation/zipball/a17b609e54acf6edf911f216dfa617ff00159ccc",
+                    "reference": "a17b609e54acf6edf911f216dfa617ff00159ccc",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0.0",
+                    "vanderlee/syllable": "^1.9"
+                },
+                "require-dev": {
+                    "laravel/pint": "^1.17",
+                    "phpunit/phpunit": "^9.0",
+                    "wp-phpunit/wp-phpunit": "^7.0",
+                    "yoast/phpunit-polyfills": "^2.0"
+                },
+                "time": "2026-12-30T13:53:28+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "GeneroWP\\ContentTranslation\\": "src/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "GeneroWP\\ContentTranslation\\Tests\\": "tests/"
+                    }
+                },
+                "scripts": {
+                    "lint": [
+                        "pint --test"
+                    ],
+                    "lint:fix": [
+                        "pint"
+                    ],
+                    "test": [
+                        "phpunit"
+                    ],
+                    "test:wp-env": [
+                        "wp-env run tests-cli --env-cwd=wp-content/plugins/gds-content-translation vendor/bin/phpunit"
+                    ],
+                    "build:production": [
+                        "@composer install --optimize-autoloader --no-dev"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Genero",
+                        "email": "info@genero.fi"
+                    }
+                ],
+                "description": "Polylang Pro helpers for block translation rules, link remapping, and editorial translation status",
+                "homepage": "https://github.com/generoi/gds-content-translation",
+                "support": {
+                    "source": "https://github.com/generoi/gds-content-translation/tree/test/site-tests",
+                    "issues": "https://github.com/generoi/gds-content-translation/issues"
+                },
+                "published-time": "2026-12-30T14:39:53+00:00"
             }
         ]
     }
